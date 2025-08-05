@@ -1,0 +1,2 @@
+API_CURRENCY = "usd"
+TOP_COINS = 10
